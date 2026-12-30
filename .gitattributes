@@ -10,3 +10,4 @@ ioncube_encoder_evaluation.zip filter=lfs diff=lfs merge=lfs -text
 ioncube_encoder5_production.rar filter=lfs diff=lfs merge=lfs -text
 erpnext-assets.rar filter=lfs diff=lfs merge=lfs -text
 ioncube_encoder_trial.zip filter=lfs diff=lfs merge=lfs -text
+devdocs.io.zip filter=lfs diff=lfs merge=lfs -text
